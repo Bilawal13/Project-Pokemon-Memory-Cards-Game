@@ -1,0 +1,42 @@
+.PokemonCard {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  padding: 5px 5px 5px 5px;
+  border-radius: 10px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.PokemonCard:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.pokemonImage {
+  height: 250px;
+  width: 250px;
+}
+.pokemonName {
+
+  color: black;
+  border-radius: 2px;
+  width: 80%;
+  height: 30px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+  overflow: hidden;
+  text-shadow: 0 0 10px yellow;
+}
+.CardsSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+}
